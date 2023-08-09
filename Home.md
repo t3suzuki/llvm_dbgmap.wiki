@@ -1,3 +1,5 @@
 Welcome to the llvm_dbgmap wiki!
 
+clang++ -emit-llvm -g -S input.cc
+
 ./bin/opt  -load ./lib/libDbgmapPass.so --bugpoint-enable-legacy-pm --hello-world input.ll
