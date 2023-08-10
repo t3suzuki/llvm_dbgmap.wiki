@@ -6,5 +6,7 @@ Welcome to the llvm_dbgmap wiki!
 
 % ./bin/llc --relocation-model=pic -filetype=obj mod.ll
 
-% clang++ mod.o
+% clang++ mod.o -o my.exec
+
+% dwarfdump -l my.exec
 
