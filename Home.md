@@ -1,5 +1,10 @@
 Welcome to the llvm_dbgmap wiki!
 
+# Build
+git clone llvm_dbgmap @ llvm-project/llvm/lib/Transforms/
+
+
+# Execution
 % clang++ -emit-llvm -g -S input.cc
 
 % ./bin/opt -load ./lib/libDbgmapPass.so --bugpoint-enable-legacy-pm --hello-world input.ll -S -o mod.ll
